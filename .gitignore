@@ -1,0 +1,7 @@
+venv/
+fresh_env/
+TEMP_ENV/
+__pycache__/
+.env
+*.pyc
+research_*.txt
