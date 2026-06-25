@@ -4,4 +4,4 @@ TEMP_ENV/
 __pycache__/
 .env
 *.pyc
-research_*.txt
+research_*.txts
